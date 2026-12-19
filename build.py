@@ -11,7 +11,7 @@ PHONE, PHONE_TEXT, WA = "+919599915429", "+91 95999 15429", "919599915429"
 EMAIL = "elitepackindia@gmail.com"
 ADDRESS = "B-10/A, Shish Ram Park, Uttam Nagar, New Delhi 110059"
 HOURS = "Monday to Friday, 8 AM to 11 PM"
-MAP = "https://www.google.com/maps?q=" + quote("Elite Pack India, Shish Ram Park, Uttam Nagar, New Delhi 110059") + "&output=embed"
+MAP = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.3503047944428!2d77.06383971482313!3d28.619261382423026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d0502e6c2d1ab%3A0x15b7799345b05c43!2sElite%20Pack%20India%20(%20Band%20Sealer%2C%20Carton%20Strapping%20Taping%20Machine%2C%20Vacuum%20Packaging%20Machine%20%2C%20Induction%20sealing%20%2C%20Shrink%20Wrapping%20)!5e0!3m2!1sen!2sin!4v1653459266411!5m2!1sen!2sin'
 
 JOBS = [("strap", "Strap boxes"), ("tape", "Tape cartons"), ("seal", "Seal pouches"), ("shrink", "Shrink wrap"), ("stretch", "Stretch wrap")]
 
